@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XV de Daena</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rosa-claro: #fdf2f2;
+            --verde-suave: #9bb698;
+            --dorado-suave: #d4af37;
+            --texto-oscuro: #4a4a4a;
+            --blanco: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--texto-oscuro);
+            background-color: var(--blanco);
+            line-height: 1.6;
+        }
+
+        /* Encabezado con imagen de fondo */
+        .header-bg {
+            background-image: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('1000158053.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4.5rem;
+            color: var(--dorado-suave);
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .intro-text {
+            max-width: 700px;
+            margin: 20px auto 0;
+            font-size: 1.2rem;
+            font-weight: 300;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            color: var(--verde-suave);
+            margin-bottom: 30px;
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background-color: var(--verde-suave);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--dorado-suave);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Cuenta Regresiva */
+        .countdown-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            max-width: 400px;
+            margin: 30px auto;
+            gap: 10px;
+        }
+
+        .count-item {
+            background: var(--rosa-claro);
+            padding: 15px 5px;
+            border-radius: 10px;
+        }
+
+        .count-num {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--verde-suave);
+        }
+
+        .count-lab {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        /* Itinerario */
+        .itinerary {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .event {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px dashed var(--rosa-claro);
+        }
+
+        /* Dress Code */
+        .dress-box {
+            background-color: var(--rosa-claro);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .important {
+            color: #d16b6b;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 3rem; }
+            .countdown-container { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bg">
+        <h1>XV de Daena</h1>
+        <p class="intro-text">
+            Con mucha alegría te invito a celebrar conmigo un día muy especial en mi vida. 
+            Acompáñame a festejar mis XV años y a crear recuerdos inolvidables juntos.
+        </p>
+    </header>
+
+    <section>
+        <h2>Faltan pocos días...</h2>
+        <div class="countdown-container">
+            <div class="count-item"><span class="count-num" id="days">0</span><span class="count-lab">Días</span></div>
+            <div class="count-item"><span class="count-num" id="hours">0</span><span class="count-lab">Horas</span></div>
+            <div class="count-item"><span class="count-num" id="minutes">0</span><span class="count-lab">Min</span></div>
+            <div class="count-item"><span class="count-num" id="seconds">0</span><span class="count-lab">Seg</span></div>
+        </div>
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+de+Daena&dates=20260801T190000Z/20260802T020000Z" class="btn" target="_blank">Recordatorio</a>
+    </section>
+
+    <section style="background-color: #fdfdfd;">
+        <h2>Itinerario</h2>
+        <div class="itinerary">
+            <div class="event"><span>7:00 pm - 8:00 pm</span> <span>Misa</span></div>
+            <div class="event"><span>9:00 pm - 10:00 pm</span> <span>Cena</span></div>
+            <div class="event"><span>10:00 pm - 11:00 pm</span> <span>Bailes tradicionales</span></div>
+            <div class="event"><span>11:00 pm - 2:00 am</span> <span>Pista abierta</span></div>
+        </div>
+        <div style="margin-top: 30px;">
+            <a href="https://maps.app.goo.gl/21P2PJpaZStUgyMS7" class="btn">Ver ubicación misa</a>
+            <a href="https://maps.app.goo.gl/4ukYvW2tRobhuKac9" class="btn">Ver ubicación salón</a>
+        </div>
+    </section>
+
+    <section>
+        <h2>Dress Code</h2>
+        <div class="dress-box">
+            <p><strong>De preferencia:</strong> Elegante</p>
+            <p><strong>Colores sugeridos:</strong> Negro, azul marino, vino, verde esmeralda, gris, tonos metálicos o incluso lo que te haga sentir lind@.</p>
+            <p class="important">FAVOR DE evitar tonos claros similares al vestido de la quinceañera (blush/champagne o cualquier ROSA).</p>
+        </div>
+    </section>
+
+    <section style="background-color: #fdf2f2;">
+        <p class="intro-text" style="font-weight: 400;">Te espero para celebrar juntos este sueño hecho realidad, es por eso que necesito la confirmación de tu asistencia.</p>
+        <br>
+        <a href="https://wa.me/524495455206?text=Hola%20Daena,%20confirmo%20mi%20asistencia%20a%20tus%20XV" class="btn" style="background-color: #25d366;">Confirma aquí</a>
+    </section>
+
+    <script>
+        const targetDate = new Date("August 1, 2026 19:00:00").getTime();
+
+        const updateCounter = setInterval(() => {
+            const now = new Date().getTime();
+            const diff = targetDate - now;
+
+            const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 6
